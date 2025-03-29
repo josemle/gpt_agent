@@ -9,8 +9,8 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "node src/index.js"
+    "start": "node init && node src/index.js",
+    "dev": "node init && node src/index.js"
   },
   "author": "reworkd",
   "dependencies": {

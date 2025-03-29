@@ -6,11 +6,11 @@
     "node": ">=18.0.0 <19.0.0"
   },
   "scripts": {
-    "build": "next build --no-lint",
-    "dev": "next dev",
+    "build": "node init && next build --no-lint",
+    "dev": "node init && next dev",
     "postinstall": "prisma generate",
     "lint": "cross-env SKIP_ENV_VALIDATION=1 next lint --fix",
-    "start": "next start",
+    "start": "node init && next start",
     "prepare": "cd .. && husky install next/.husky",
     "test": "cross-env SKIP_ENV_VALIDATION=1 jest"
   },
